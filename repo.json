@@ -3,7 +3,7 @@
     "Author": "Kaede",
     "Name": "Gathering Log Helper",
     "InternalName": "GatheringLogHelper",
-    "AssemblyVersion": "0.2.0.30",
+    "AssemblyVersion": "0.2.0.31",
     "RepoUrl": "https://github.com/Kaede-Azura/GatheringLogHelper",
     "IconUrl": "https://raw.githubusercontent.com/Kaede-Azura/GatheringLogHelper/d0f33133d3df3a66aed7ee6cfe6da6b8f39a7c4d/images/icon.png",
     "Description": "补全采矿工和园艺工的采集笔记，追踪采集成就进度。自动采集需要 GatherBuddy Reborn，寻路插件可选 vnavmesh 或 Navex。",
@@ -16,13 +16,13 @@
       "MIN",
       "BTN"
     ],
-    "DownloadLinkInstall": "https://github.com/Kaede-Azura/GatheringLogHelper/releases/download/v0.2.0.30/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Kaede-Azura/GatheringLogHelper/releases/download/v0.2.0.30/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Kaede-Azura/GatheringLogHelper/releases/download/v0.2.0.30/latest.zip",
+    "DownloadLinkInstall": "https://github.com/Kaede-Azura/GatheringLogHelper/releases/download/v0.2.0.31/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Kaede-Azura/GatheringLogHelper/releases/download/v0.2.0.31/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Kaede-Azura/GatheringLogHelper/releases/download/v0.2.0.31/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798013015,
+    "LastUpdate": 1798036477,
     "DownloadCount": 0,
-    "Changelog": "修复卫月插件安装器中图标显示为问号的问题。"
+    "Changelog": "支持最新版GatherBuddy Reborn 7.5.8.1501"
   }
 ]
