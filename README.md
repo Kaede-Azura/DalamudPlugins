@@ -16,6 +16,6 @@ https://raw.githubusercontent.com/Kaede-Azura/DalamudPlugins/main/repo.json
 | --- | --- | --- | --- |
 | [Gathering Log Helper](https://github.com/Kaede-Azura/GatheringLogHelper) | 7.5 | 补全采矿工和园艺工的采集笔记，追踪成就进度 | [Kaede](https://github.com/Kaede-Azura) |
 
-[版本下载](https://github.com/Kaede-Azura/DalamudPlugins/releases) · [问题反馈](https://github.com/Kaede-Azura/DalamudPlugins/issues)
+[问题反馈](https://github.com/Kaede-Azura/DalamudPlugins/issues)
 
 [**BSD-3-Clause license**](LICENSE)
