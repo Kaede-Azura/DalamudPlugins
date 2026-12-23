@@ -3,8 +3,9 @@
     "Author": "Kaede",
     "Name": "Gathering Log Helper",
     "InternalName": "GatheringLogHelper",
-    "AssemblyVersion": "0.2.0.29",
+    "AssemblyVersion": "0.2.0.30",
     "RepoUrl": "https://github.com/Kaede-Azura/GatheringLogHelper",
+    "IconUrl": "https://raw.githubusercontent.com/Kaede-Azura/GatheringLogHelper/d0f33133d3df3a66aed7ee6cfe6da6b8f39a7c4d/images/icon.png",
     "Description": "补全采矿工和园艺工的采集笔记，追踪采集成就进度。自动采集需要 GatherBuddy Reborn，寻路插件可选 vnavmesh 或 Navex。",
     "Punchline": "伐遍世界，镐不停歇",
     "ApplicableVersion": "any",
@@ -15,13 +16,13 @@
       "MIN",
       "BTN"
     ],
-    "DownloadLinkInstall": "https://github.com/Kaede-Azura/DalamudPlugins/releases/download/GLH-v0.2.0.29/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Kaede-Azura/DalamudPlugins/releases/download/GLH-v0.2.0.29/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Kaede-Azura/DalamudPlugins/releases/download/GLH-v0.2.0.29/latest.zip",
+    "DownloadLinkInstall": "https://github.com/Kaede-Azura/DalamudPlugins/releases/download/GLH-v0.2.0.30/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Kaede-Azura/DalamudPlugins/releases/download/GLH-v0.2.0.30/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Kaede-Azura/DalamudPlugins/releases/download/GLH-v0.2.0.30/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798011345,
+    "LastUpdate": 1798013015,
     "DownloadCount": 0,
-    "Changelog": "在「环境检查」或「设置 → 集成与诊断」手动选择 Navex（推荐）或 vnavmesh。"
+    "Changelog": "修复卫月插件安装器中图标显示为问号的问题。"
   }
 ]
