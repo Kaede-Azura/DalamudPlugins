@@ -3,7 +3,7 @@
     "Author": "Kaede",
     "Name": "Gathering Log Helper",
     "InternalName": "GatheringLogHelper",
-    "AssemblyVersion": "0.2.0.34",
+    "AssemblyVersion": "0.2.0.35",
     "RepoUrl": "https://github.com/Kaede-Azura/GatheringLogHelper",
     "IconUrl": "https://raw.githubusercontent.com/Kaede-Azura/GatheringLogHelper/d0f33133d3df3a66aed7ee6cfe6da6b8f39a7c4d/images/icon.png",
     "Description": "补全采矿工和园艺工的采集笔记，追踪采集成就进度。自动采集需要 GatherBuddy Reborn，寻路插件可选 vnavmesh 或 Navex。",
@@ -16,13 +16,13 @@
       "MIN",
       "BTN"
     ],
-    "DownloadLinkInstall": "https://github.com/Kaede-Azura/GatheringLogHelper/releases/download/v0.2.0.34/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Kaede-Azura/GatheringLogHelper/releases/download/v0.2.0.34/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Kaede-Azura/GatheringLogHelper/releases/download/v0.2.0.34/latest.zip",
+    "DownloadLinkInstall": "https://github.com/Kaede-Azura/GatheringLogHelper/releases/download/v0.2.0.35/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Kaede-Azura/GatheringLogHelper/releases/download/v0.2.0.35/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Kaede-Azura/GatheringLogHelper/releases/download/v0.2.0.35/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798563026,
+    "LastUpdate": 1798565262,
     "DownloadCount": 0,
-    "Changelog": "优化田园郡中转和采集窗口交接。新增提前降落距离、GBR 随机落点、同大区返回原服和一键导出诊断日志。"
+    "Changelog": "优化田园郡中转和采集窗口交接。新增提前降落距离、GBR 随机落点、同大区返回原服和一键导出诊断日志。新增水晶上限提醒。"
   }
 ]
